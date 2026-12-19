@@ -9,6 +9,7 @@ body:not(.neverpresent) {
 
 #top {
 	width: 100%;
+	margin-inline: 0;
 	background: #fff;
 	font-family: Arial, system-ui;
 	
@@ -241,6 +242,10 @@ nav {
     			animation: analyze .6s 1s forwards, popout .3s cubic-bezier(0.83, 0, 0.17, 1) 2s forwards;
     		}
     	}
+}
+
+footer {
+	margin-inline: 0;
 }
 
 }
