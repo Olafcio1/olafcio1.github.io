@@ -5,6 +5,33 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Olafcio - Portfolio</title>
 	<link rel="stylesheet" type="text/css" href="./assets/styles.css">
+	<script>
+		if (location.search.includes("2000") || location.search.includes("legacy")) {
+			// I usually am a fan of 2000s, but recently I've read about france telecom.
+			// First I was impressed by the fact they were involved in ASM.
+			// Later I read about the "Orange(AB) suicides".  [France Telecom rebranded to Orange.]
+			// Like what the fuck how hard have they been pushing these workers to quit... That's probably the worst company from 2000s there was.
+			// Is that the only reason why they rebranded? That would have been fucking insane but I don't think so. The reason is probably going more metro.
+			//
+			// That I got to know because I was curious about what was objectweb.org.
+			// That was an open-source consortium made out of multiple companies, including france telecom.
+			// Then in around 2007 they merged with a chinese company, 'orientware'.
+			// Which is how the name 'ow2' was made in the maven artifacts (eg of ASM): objectweb + orientware = same abbreviations = ow + ow = ow2.
+			//
+			//
+			//
+			// Other than the france telecom bullshit everyting was better.
+			// Like everything had much more thought and work put into it. 3D, custom shapes, etc.
+			// Maybe everything except the security of stuff. Today security is better but privacy is worse which I would say results in the same thing: you're still hacked, either by randoms or by the most rich companies. Which do you prefer?
+			
+			// Anyway let's fucking get to applying the stylesheet
+			let css = document.createElement("link");
+			css.rel='stylesheet';
+			css.type='text/css';
+			css.href='./legacy.css';
+			document.head.append(css);
+		}
+	</script>
 </head>
 <body>
 	<main>
@@ -135,6 +162,14 @@
 					</li>
 					<li>
 						<a href="https://github.com/Olafcio1/CornSeeker" target="_blank">CornSeeker</a>
+					</li>
+				</ul>
+			</div>
+			<div class="category">
+				<p>Easter Eggs</p>
+				<ul>
+					<li>
+						<a href="?legacy" target="_blank">Visit the 2000's makeup</a>
 					</li>
 				</ul>
 			</div>
