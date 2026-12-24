@@ -151,6 +151,38 @@
           </div>
         </div>
       </section>
+      <section id="reduce-boilerplate">
+        <div class="title">
+          <h2>Reduce <span>90% boilerplate</span></h2>
+          <p>Extensible, deduplicated auto-registration.</p>
+        </div>
+        <div class="container">
+          <div class="window">
+            <div class="tabs">
+              <div class="tab"><div class="icon icon-blue">C</div><span>Config.java</span></div>
+            </div>
+            <div class="screen">
+              <p>@AutoConfiguration</p>
+              <p>@AutoFilename</p>
+              <p></p>
+              <p>public class Config implements AutoConfiguration {</p>
+              <p>  @YAML(comment = "Prefix in command responses")</p>
+              <p>  public String prefix = "&dLifesteal&8 ›&7 ";</p>
+              <p>}</p>
+            </div>
+          </div>
+          <div class="window">
+            <div class="tabs">
+              <div class="tab"><div class="icon icon-red">Y</div><span>config.yml</span></div>
+            </div>
+            <div class="screen">
+              <p># Prefix in command responses</p>
+              <p>prefix: "&dLifesteal&8 ›&7 "</p>
+              <p></p>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
     <script src="./scripts/index.js" type="module" async defer></script>
   </body>
